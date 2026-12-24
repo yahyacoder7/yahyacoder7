@@ -1,5 +1,6 @@
 # 💫 Wlcome Friend:
-<h2>I Am Yahya — A Backend Engineer Student</h2><br><br>🔭 I’m currently working on 'Sentit Project'<br>🌱 I’m currently learning system design
+<h2>I Am Yahya — A Backend Engineer Student</h2> <br><br>🔭 I’m currently working on 'Sentit Project'<br>🌱 I’m currently learning system design
+
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/yahya-meksen) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/onl.yahya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yahya-meksen) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yahya.exe07@gmail.com) 
 
